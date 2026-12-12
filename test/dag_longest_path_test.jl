@@ -1,3 +1,5 @@
+# Newer Graphs also exports `dag_longest_path`; be explicit about which one is tested
+using GraphsExt: dag_longest_path
 using Graphs.SimpleGraphs: DiGraph
 using Graphs: add_vertices!, add_edge!, topological_sort
 
