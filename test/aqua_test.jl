@@ -5,11 +5,6 @@ using Aqua: Aqua
     Aqua.test_deps_compat(GraphsExt)
 end
 
-# This often gives false positive
-@testset "aqua project toml formatting" begin
-    Aqua.test_project_toml_formatting(GraphsExt)
-end
-
 @testset "aqua unbound_args" begin
     Aqua.test_unbound_args(GraphsExt)
 end
@@ -24,7 +19,7 @@ end
 # end
 
 @testset "aqua piracy" begin
-    Aqua.test_piracy(GraphsExt)
+    Aqua.test_piracies(GraphsExt)
 end
 
 @testset "aqua project extras" begin
