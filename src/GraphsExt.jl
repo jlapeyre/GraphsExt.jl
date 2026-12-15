@@ -10,7 +10,7 @@ using Graphs:
     outneighbors,
     edgetype
 using Graphs.SimpleGraphs: AbstractSimpleGraph, DiGraph, SimpleDiGraph, SimpleGraph
-using Dictionaries: Dictionary
+using Dictionaries: Dictionaries, Dictionary
 
 export split_edge!, EdgesOrdered, edges_topological, dag_longest_path, remove_vertices!
 
